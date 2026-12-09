@@ -1,0 +1,20 @@
+# .github/dependabot.yml
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+    target-branch: staging
+
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: daily
+    target-branch: staging
+    open-pull-requests-limit: 0
+    groups:
+      all-npm-dependencies:
+        applies-to: security-updates
+        patterns:
+          - "*"
